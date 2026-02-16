@@ -1,4 +1,15 @@
-.env
-node_modules/
 __pycache__/
+*.pyc
+
+
+venv/
+
+
+.env
+
+
+temp.pdf
+*.pdf
+
+
 .DS_Store
